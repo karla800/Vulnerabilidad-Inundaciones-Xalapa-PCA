@@ -37,7 +37,8 @@ El análisis multivariado se basa en cinco indicadores clave del Censo INEGI 202
 
 ## 📦 Entregables
 * [x] Protocolo de investigación y diseño metodológico (`Proyecto 13 pasos.pdf`)
-* [x] Cartel científico presentado en la V Expo: Estadística en el Entorno (`Cartel Inundaciones.pdf`)
+* [x] Cartel Científico (V Expo: Estadística en el Entorno)
+![Cartel Científico](Cartel%20Inundaciones.png)
 * [ ] Scripts de limpieza, cruce espacial y PCA en R
 * [ ] Mapas temáticos de vulnerabilidad por manzana
 * [ ] Dashboard interactivo en Tableau Public
