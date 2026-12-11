@@ -35,9 +35,15 @@ El análisis multivariado se basa en cinco indicadores clave del Censo INEGI 202
 * **Manipulación y Gráficos:** `dplyr`, `ggplot2`
 * **Visualización Interactiva:** Tableau Public
 
-## 📦 Entregables Planeados
+## 📦 Entregables
 * [x] Protocolo de investigación y diseño metodológico (`Proyecto 13 pasos.pdf`)
+* [x] Cartel científico presentado en la V Expo: Estadística en el Entorno (`Cartel Inundaciones.pdf`)
 * [ ] Scripts de limpieza, cruce espacial y PCA en R
 * [ ] Mapas temáticos de vulnerabilidad por manzana
 * [ ] Dashboard interactivo en Tableau Public
 
+## 📁 Estructura del Repositorio
+```text
+├── Proyecto 13 pasos.pdf     # Protocolo completo de investigación y diseño metodológico
+├── Cartel Inundaciones.pdf   # Cartel científico (V Expo: Estadística en el Entorno)
+└── README.md                 # Este archivo
